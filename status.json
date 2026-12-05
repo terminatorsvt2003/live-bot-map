@@ -1,0 +1,198 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-05T03:49:23Z",
+ "generated_label": "Dec 4, 8:49 PM MST",
+ "tz": "America/Phoenix",
+ "tz_abbr": "MST",
+ "clusters": [
+  {
+   "id": "money",
+   "label": "Money",
+   "color": "#22c55e",
+   "count": 2
+  },
+  {
+   "id": "work",
+   "label": "Work and career",
+   "color": "#3b82f6",
+   "count": 3
+  },
+  {
+   "id": "vehicles",
+   "label": "Vehicles and travel",
+   "color": "#f97316",
+   "count": 2
+  },
+  {
+   "id": "home",
+   "label": "Home and life",
+   "color": "#a855f7",
+   "count": 4
+  },
+  {
+   "id": "gear",
+   "label": "Gear",
+   "color": "#eab308",
+   "count": 1
+  },
+  {
+   "id": "map",
+   "label": "Map",
+   "color": "#ec4899",
+   "count": 1
+  },
+  {
+   "id": "other",
+   "label": "Other / unsorted",
+   "color": "#64748b",
+   "count": 0
+  }
+ ],
+ "bots": [
+  {
+   "id": "roadtrip-bot",
+   "name": "Roadtrip Bot",
+   "role": "Road trip planning",
+   "cluster": "vehicles",
+   "status": "quiet",
+   "last_active": null,
+   "last_active_label": "No recent activity",
+   "msgs_24h": 0,
+   "msgs_7d": 0
+  },
+  {
+   "id": "live-bot-map",
+   "name": "Live Bot Map",
+   "role": "Keeps this map live",
+   "cluster": "map",
+   "status": "quiet",
+   "last_active": null,
+   "last_active_label": "No recent activity",
+   "msgs_24h": 0,
+   "msgs_7d": 0
+  },
+  {
+   "id": "car-bot",
+   "name": "Car Bot",
+   "role": "Vehicles and maintenance",
+   "cluster": "vehicles",
+   "status": "quiet",
+   "last_active": null,
+   "last_active_label": "No recent activity",
+   "msgs_24h": 0,
+   "msgs_7d": 0
+  },
+  {
+   "id": "work-bot",
+   "name": "Work Bot",
+   "role": "Day-job assistant",
+   "cluster": "work",
+   "status": "quiet",
+   "last_active": null,
+   "last_active_label": "No recent activity",
+   "msgs_24h": 0,
+   "msgs_7d": 0
+  },
+  {
+   "id": "health-bot",
+   "name": "Health Bot",
+   "role": "Health and fitness",
+   "cluster": "home",
+   "status": "quiet",
+   "last_active": null,
+   "last_active_label": "No recent activity",
+   "msgs_24h": 0,
+   "msgs_7d": 0
+  },
+  {
+   "id": "gc-motors",
+   "name": "GC Motors",
+   "role": "Small business",
+   "cluster": "work",
+   "status": "quiet",
+   "last_active": null,
+   "last_active_label": "No recent activity",
+   "msgs_24h": 0,
+   "msgs_7d": 0
+  },
+  {
+   "id": "pew-bot",
+   "name": "Pew Bot",
+   "role": "Gear and equipment",
+   "cluster": "gear",
+   "status": "quiet",
+   "last_active": null,
+   "last_active_label": "No recent activity",
+   "msgs_24h": 0,
+   "msgs_7d": 0
+  },
+  {
+   "id": "ghost-privacy-scrubber",
+   "name": "Ghost · Privacy Scrubber",
+   "role": "Privacy scrubbing",
+   "cluster": "home",
+   "status": "quiet",
+   "last_active": null,
+   "last_active_label": "No recent activity",
+   "msgs_24h": 0,
+   "msgs_7d": 0
+  },
+  {
+   "id": "luna",
+   "name": "Luna",
+   "role": "Home assistant",
+   "cluster": "home",
+   "status": "idle",
+   "last_active": "2026-09-03T02:09:39Z",
+   "last_active_label": "Sep 2, 7:09 PM MST",
+   "msgs_24h": 0,
+   "msgs_7d": 0
+  },
+  {
+   "id": "stock-bot",
+   "name": "Stock Bot",
+   "role": "Markets and trading",
+   "cluster": "money",
+   "status": "quiet",
+   "last_active": null,
+   "last_active_label": "No recent activity",
+   "msgs_24h": 0,
+   "msgs_7d": 0
+  },
+  {
+   "id": "cfo-bot",
+   "name": "CFO Bot",
+   "role": "Personal finance",
+   "cluster": "money",
+   "status": "quiet",
+   "last_active": null,
+   "last_active_label": "No recent activity",
+   "msgs_24h": 0,
+   "msgs_7d": 0
+  },
+  {
+   "id": "watch-bot",
+   "name": "Watch Bot",
+   "role": "What to watch",
+   "cluster": "home",
+   "status": "quiet",
+   "last_active": null,
+   "last_active_label": "No recent activity",
+   "msgs_24h": 0,
+   "msgs_7d": 0
+  },
+  {
+   "id": "career-bot",
+   "name": "Career Bot",
+   "role": "Career and job search",
+   "cluster": "work",
+   "status": "quiet",
+   "last_active": null,
+   "last_active_label": "No recent activity",
+   "msgs_24h": 0,
+   "msgs_7d": 0
+  }
+ ],
+ "events": [],
+ "projects": []
+}

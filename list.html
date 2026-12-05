@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<title>List · Live Bot Map</title>
+<link rel="stylesheet" href="app.css">
+</head><body>
+<header>
+ <div><h1>Grey's Live Bot Map</h1><div class="meta" id="updated">Loading…</div></div>
+ <nav><a href="index.html">Map</a><a href="list.html" class="on">List</a><a href="constellation.html">Constellation</a></nav>
+ <input type="search" id="q" placeholder="Search bots or roles" aria-label="Search bots">
+</header>
+<div id="banner" class="banner"></div>
+<main id="list"></main>
+<div class="ticker"><span class="lbl">Activity</span><div class="track" id="ticker"></div></div>
+<script src="config.js"></script><script src="common.js"></script><script src="list.js"></script><script src="ticker.js"></script></body></html>
