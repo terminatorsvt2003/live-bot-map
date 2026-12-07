@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-06T13:04:06Z",
- "generated_label": "Dec 6, 6:04 AM MST",
+ "generated_at": "2026-12-07T13:01:49Z",
+ "generated_label": "Dec 7, 6:01 AM MST",
  "tz": "America/Phoenix",
  "tz_abbr": "MST",
  "clusters": [
@@ -45,7 +45,7 @@
    "id": "other",
    "label": "Other / unsorted",
    "color": "#64748b",
-   "count": 0
+   "count": 1
   }
  ],
  "bots": [
@@ -175,6 +175,17 @@
    "name": "Watch Bot",
    "role": "What to watch",
    "cluster": "home",
+   "status": "quiet",
+   "last_active": null,
+   "last_active_label": "No recent activity",
+   "msgs_24h": 0,
+   "msgs_7d": 0
+  },
+  {
+   "id": "home-bot",
+   "name": "Home Bot",
+   "role": "Unsorted bot",
+   "cluster": "other",
    "status": "quiet",
    "last_active": null,
    "last_active_label": "No recent activity",
