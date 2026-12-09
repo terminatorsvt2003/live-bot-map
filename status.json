@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T13:07:20Z",
- "generated_label": "Dec 8, 6:07 AM MST",
+ "generated_at": "2026-12-09T13:05:25Z",
+ "generated_label": "Dec 9, 6:05 AM MST",
  "tz": "America/Phoenix",
  "tz_abbr": "MST",
  "clusters": [
@@ -45,7 +45,7 @@
    "id": "other",
    "label": "Other / unsorted",
    "color": "#64748b",
-   "count": 1
+   "count": 2
   }
  ],
  "bots": [
@@ -184,6 +184,17 @@
   {
    "id": "home-bot",
    "name": "Home Bot",
+   "role": "Unsorted bot",
+   "cluster": "other",
+   "status": "quiet",
+   "last_active": null,
+   "last_active_label": "No recent activity",
+   "msgs_24h": 0,
+   "msgs_7d": 0
+  },
+  {
+   "id": "code-bot",
+   "name": "Code Bot",
    "role": "Unsorted bot",
    "cluster": "other",
    "status": "quiet",
