@@ -19,7 +19,7 @@
         var n = M.el("div", "n", b.name); n.appendChild(M.el("span", "badge " + b.status, b.status));
         k.appendChild(n); k.appendChild(M.el("div", "r", b.role));
         k.appendChild(M.el("div", "s", "Last active: " + M.fmt(b.last_active) + (b.last_active ? " (" + M.ago(b.last_active) + ")" : "")));
-        k.appendChild(M.el("div", "s", "Messages: " + b.msgs_24h + " today · " + b.msgs_7d + " this week"));
+        k.appendChild(M.el("div", "s", "Messages: " + b.msgs_24h + " in 24h · " + b.msgs_7d + " in 7 days"));
         cards.appendChild(k); shown++;
       });
       g.appendChild(cards); root.appendChild(g);

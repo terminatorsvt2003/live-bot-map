@@ -4,7 +4,7 @@
   "use strict";
   var TZ = window.DISPLAY_TZ || "America/Phoenix";
   var ABBR = window.DISPLAY_TZ_ABBR || "MST";
-  var STALE_MIN = 90;
+  var STALE_MIN = 26 * 60; // feed refreshes once a day
   var RE_ID = /^[a-z0-9-]{1,40}$/, RE_COLOR = /^#[0-9a-fA-F]{6}$/,
       RE_TS = /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ$/,
       RE_TEXT = /^[^<>@\\]{0,80}$/, STATUSES = ["active", "recent", "idle", "quiet"];
