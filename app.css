@@ -8,7 +8,7 @@ nav a{color:var(--mute);text-decoration:none;margin-right:14px;font-size:14px}na
 input[type=search]{background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:7px 10px;min-width:200px}
 .banner{display:none;padding:8px 20px;font-size:14px}.banner.show{display:block}.banner.err{background:#4a1520;color:#ffd2d9}.banner.warn{background:#4a3a10;color:#ffe9a8}
 main{padding:12px 20px 70px}
-#map{width:100%;height:calc(100vh - 170px);min-height:460px;display:block}
+#map{width:100%;height:calc(100vh - 215px);min-height:420px;display:block}
 .hub-label{font-weight:700;font-size:15px;fill:var(--ink);text-anchor:middle;pointer-events:none}
 .hub-count{font-size:12px;fill:var(--mute);text-anchor:middle;pointer-events:none}
 .bot-label{font-size:12px;fill:var(--ink);text-anchor:middle;pointer-events:none}

@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T22:56:26Z",
- "generated_label": "Dec 10, 3:56 PM MST",
+ "generated_at": "2026-12-10T22:58:56Z",
+ "generated_label": "Dec 10, 3:58 PM MST",
  "tz": "America/Phoenix",
  "tz_abbr": "MST",
  "clusters": [
@@ -15,7 +15,7 @@
    "id": "work",
    "label": "Work and career",
    "color": "#3b82f6",
-   "count": 3
+   "count": 4
   },
   {
    "id": "vehicles",
@@ -27,7 +27,7 @@
    "id": "home",
    "label": "Home and life",
    "color": "#a855f7",
-   "count": 4
+   "count": 5
   },
   {
    "id": "gear",
@@ -45,7 +45,7 @@
    "id": "other",
    "label": "Other / unsorted",
    "color": "#64748b",
-   "count": 2
+   "count": 0
   }
  ],
  "bots": [
@@ -66,10 +66,10 @@
    "role": "Keeps this map live",
    "cluster": "map",
    "status": "active",
-   "last_active": "2026-12-10T22:55:44Z",
-   "last_active_label": "Dec 10, 3:55 PM MST",
-   "msgs_24h": 5,
-   "msgs_7d": 15
+   "last_active": "2026-12-10T22:58:41Z",
+   "last_active_label": "Dec 10, 3:58 PM MST",
+   "msgs_24h": 7,
+   "msgs_7d": 17
   },
   {
    "id": "car-bot",
@@ -184,8 +184,8 @@
   {
    "id": "home-bot",
    "name": "Home Bot",
-   "role": "Unsorted bot",
-   "cluster": "other",
+   "role": "Home search and moving",
+   "cluster": "home",
    "status": "recent",
    "last_active": "2026-12-06T16:41:23Z",
    "last_active_label": "Dec 6, 9:41 AM MST",
@@ -195,8 +195,8 @@
   {
    "id": "code-bot",
    "name": "Code Bot",
-   "role": "Unsorted bot",
-   "cluster": "other",
+   "role": "Code and infrastructure",
+   "cluster": "work",
    "status": "active",
    "last_active": "2026-12-10T19:18:16Z",
    "last_active_label": "Dec 10, 12:18 PM MST",
@@ -220,9 +220,9 @@
    "bot": "live-bot-map",
    "cluster": "map",
    "kind": "activity",
-   "at": "2026-12-10T22:55:44Z",
-   "label": "Dec 10, 3:55 PM MST",
-   "text": "Live Bot Map handled 5 messages that day"
+   "at": "2026-12-10T22:58:41Z",
+   "label": "Dec 10, 3:58 PM MST",
+   "text": "Live Bot Map handled 7 messages that day"
   },
   {
    "bot": "luna",
@@ -242,7 +242,7 @@
   },
   {
    "bot": "code-bot",
-   "cluster": "other",
+   "cluster": "work",
    "kind": "activity",
    "at": "2026-12-10T19:18:16Z",
    "label": "Dec 10, 12:18 PM MST",
@@ -274,7 +274,7 @@
   },
   {
    "bot": "code-bot",
-   "cluster": "other",
+   "cluster": "work",
    "kind": "activity",
    "at": "2026-12-10T03:38:29Z",
    "label": "Dec 9, 8:38 PM MST",
@@ -346,7 +346,7 @@
   },
   {
    "bot": "code-bot",
-   "cluster": "other",
+   "cluster": "work",
    "kind": "activity",
    "at": "2026-12-09T03:40:36Z",
    "label": "Dec 8, 8:40 PM MST",
@@ -466,7 +466,7 @@
   },
   {
    "bot": "home-bot",
-   "cluster": "other",
+   "cluster": "home",
    "kind": "activity",
    "at": "2026-12-06T16:41:23Z",
    "label": "Dec 6, 9:41 AM MST",
