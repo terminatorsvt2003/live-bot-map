@@ -19,7 +19,9 @@ main{padding:12px 20px 70px}
 @keyframes pulse{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(2.4)}}
 .ticker{position:fixed;left:0;right:0;bottom:0;height:40px;background:#0a0f22ee;border-top:1px solid var(--line);overflow:hidden;white-space:nowrap;display:flex;align-items:center}
 .ticker .lbl{padding:0 14px;color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:1px;flex:none}
-.ticker .track{display:inline-block;animation:tick 60s linear infinite;padding-left:100%}
+.ticker .track{display:inline-block;animation:tick 240s linear infinite;padding-left:100%}
+.ticker:hover .track,.ticker:focus-within .track{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.ticker{overflow-x:auto}.ticker .track{animation:none;padding-left:0}}
 .ticker .item{margin-right:42px;font-size:14px}.ticker .item b{font-weight:600}
 @keyframes tick{to{transform:translateX(-100%)}}
 .legend{display:flex;flex-wrap:wrap;gap:14px;margin:8px 0;font-size:13px;color:var(--mute)}
