@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T13:05:54Z",
- "generated_label": "Dec 11, 6:05 AM MST",
+ "generated_at": "2026-12-12T13:05:40Z",
+ "generated_label": "Dec 12, 6:05 AM MST",
  "tz": "America/Phoenix",
  "tz_abbr": "MST",
  "clusters": [
@@ -54,11 +54,11 @@
    "name": "Roadtrip Bot",
    "role": "Road trip planning",
    "cluster": "vehicles",
-   "status": "recent",
-   "last_active": "2026-12-10T03:10:44Z",
-   "last_active_label": "Dec 9, 8:10 PM MST",
-   "msgs_24h": 0,
-   "msgs_7d": 59
+   "status": "active",
+   "last_active": "2026-12-12T02:31:51Z",
+   "last_active_label": "Dec 11, 7:31 PM MST",
+   "msgs_24h": 17,
+   "msgs_7d": 58
   },
   {
    "id": "live-bot-map",
@@ -66,10 +66,10 @@
    "role": "Keeps this map live",
    "cluster": "map",
    "status": "active",
-   "last_active": "2026-12-10T23:06:50Z",
-   "last_active_label": "Dec 10, 4:06 PM MST",
-   "msgs_24h": 10,
-   "msgs_7d": 20
+   "last_active": "2026-12-11T13:08:20Z",
+   "last_active_label": "Dec 11, 6:08 AM MST",
+   "msgs_24h": 1,
+   "msgs_7d": 11
   },
   {
    "id": "car-bot",
@@ -77,10 +77,10 @@
    "role": "Vehicles and maintenance",
    "cluster": "vehicles",
    "status": "active",
-   "last_active": "2026-12-10T17:13:02Z",
-   "last_active_label": "Dec 10, 10:13 AM MST",
-   "msgs_24h": 6,
-   "msgs_7d": 46
+   "last_active": "2026-12-11T19:12:28Z",
+   "last_active_label": "Dec 11, 12:12 PM MST",
+   "msgs_24h": 9,
+   "msgs_7d": 55
   },
   {
    "id": "work-bot",
@@ -98,22 +98,22 @@
    "name": "Health Bot",
    "role": "Health and fitness",
    "cluster": "home",
-   "status": "active",
+   "status": "recent",
    "last_active": "2026-12-10T15:31:43Z",
    "last_active_label": "Dec 10, 8:31 AM MST",
-   "msgs_24h": 6,
-   "msgs_7d": 113
+   "msgs_24h": 0,
+   "msgs_7d": 95
   },
   {
    "id": "gc-motors",
    "name": "GC Motors",
    "role": "Small business",
    "cluster": "work",
-   "status": "recent",
+   "status": "idle",
    "last_active": "2026-12-05T02:02:35Z",
    "last_active_label": "Dec 4, 7:02 PM MST",
    "msgs_24h": 0,
-   "msgs_7d": 18
+   "msgs_7d": 0
   },
   {
    "id": "pew-bot",
@@ -121,21 +121,21 @@
    "role": "Gear and equipment",
    "cluster": "gear",
    "status": "active",
-   "last_active": "2026-12-11T00:09:38Z",
-   "last_active_label": "Dec 10, 5:09 PM MST",
-   "msgs_24h": 29,
-   "msgs_7d": 108
+   "last_active": "2026-12-12T01:02:47Z",
+   "last_active_label": "Dec 11, 6:02 PM MST",
+   "msgs_24h": 11,
+   "msgs_7d": 98
   },
   {
    "id": "ghost-privacy-scrubber",
    "name": "Ghost · Privacy Scrubber",
    "role": "Privacy scrubbing",
    "cluster": "home",
-   "status": "active",
+   "status": "recent",
    "last_active": "2026-12-10T23:49:07Z",
    "last_active_label": "Dec 10, 4:49 PM MST",
-   "msgs_24h": 23,
-   "msgs_7d": 59
+   "msgs_24h": 0,
+   "msgs_7d": 36
   },
   {
    "id": "luna",
@@ -143,10 +143,10 @@
    "role": "Home assistant",
    "cluster": "home",
    "status": "active",
-   "last_active": "2026-12-11T03:40:35Z",
-   "last_active_label": "Dec 10, 8:40 PM MST",
-   "msgs_24h": 195,
-   "msgs_7d": 1136
+   "last_active": "2026-12-12T05:28:34Z",
+   "last_active_label": "Dec 11, 10:28 PM MST",
+   "msgs_24h": 185,
+   "msgs_7d": 1207
   },
   {
    "id": "stock-bot",
@@ -154,32 +154,32 @@
    "role": "Markets and trading",
    "cluster": "money",
    "status": "active",
-   "last_active": "2026-12-10T21:34:31Z",
-   "last_active_label": "Dec 10, 2:34 PM MST",
-   "msgs_24h": 9,
-   "msgs_7d": 90
+   "last_active": "2026-12-12T05:03:48Z",
+   "last_active_label": "Dec 11, 10:03 PM MST",
+   "msgs_24h": 68,
+   "msgs_7d": 128
   },
   {
    "id": "cfo-bot",
    "name": "CFO Bot",
    "role": "Personal finance",
    "cluster": "money",
-   "status": "active",
+   "status": "recent",
    "last_active": "2026-12-11T12:48:52Z",
    "last_active_label": "Dec 11, 5:48 AM MST",
-   "msgs_24h": 6,
-   "msgs_7d": 10
+   "msgs_24h": 0,
+   "msgs_7d": 9
   },
   {
    "id": "watch-bot",
    "name": "Watch Bot",
    "role": "What to watch",
    "cluster": "home",
-   "status": "idle",
-   "last_active": "2026-12-02T20:04:22Z",
-   "last_active_label": "Dec 2, 1:04 PM MST",
-   "msgs_24h": 0,
-   "msgs_7d": 0
+   "status": "active",
+   "last_active": "2026-12-12T02:44:05Z",
+   "last_active_label": "Dec 11, 7:44 PM MST",
+   "msgs_24h": 17,
+   "msgs_7d": 17
   },
   {
    "id": "home-bot",
@@ -198,10 +198,10 @@
    "role": "Code and infrastructure",
    "cluster": "work",
    "status": "active",
-   "last_active": "2026-12-10T19:18:16Z",
-   "last_active_label": "Dec 10, 12:18 PM MST",
-   "msgs_24h": 42,
-   "msgs_7d": 203
+   "last_active": "2026-12-12T03:23:14Z",
+   "last_active_label": "Dec 11, 8:23 PM MST",
+   "msgs_24h": 45,
+   "msgs_7d": 248
   },
   {
    "id": "career-bot",
@@ -216,6 +216,70 @@
   }
  ],
  "events": [
+  {
+   "bot": "luna",
+   "cluster": "home",
+   "kind": "activity",
+   "at": "2026-12-12T05:28:34Z",
+   "label": "Dec 11, 10:28 PM MST",
+   "text": "Luna handled 185 messages that day"
+  },
+  {
+   "bot": "stock-bot",
+   "cluster": "money",
+   "kind": "activity",
+   "at": "2026-12-12T05:03:48Z",
+   "label": "Dec 11, 10:03 PM MST",
+   "text": "Stock Bot handled 68 messages that day"
+  },
+  {
+   "bot": "code-bot",
+   "cluster": "work",
+   "kind": "activity",
+   "at": "2026-12-12T03:23:14Z",
+   "label": "Dec 11, 8:23 PM MST",
+   "text": "Code Bot handled 45 messages that day"
+  },
+  {
+   "bot": "watch-bot",
+   "cluster": "home",
+   "kind": "activity",
+   "at": "2026-12-12T02:44:05Z",
+   "label": "Dec 11, 7:44 PM MST",
+   "text": "Watch Bot handled 17 messages that day"
+  },
+  {
+   "bot": "roadtrip-bot",
+   "cluster": "vehicles",
+   "kind": "activity",
+   "at": "2026-12-12T02:31:51Z",
+   "label": "Dec 11, 7:31 PM MST",
+   "text": "Roadtrip Bot handled 17 messages that day"
+  },
+  {
+   "bot": "pew-bot",
+   "cluster": "gear",
+   "kind": "activity",
+   "at": "2026-12-12T01:02:47Z",
+   "label": "Dec 11, 6:02 PM MST",
+   "text": "Pew Bot handled 11 messages that day"
+  },
+  {
+   "bot": "car-bot",
+   "cluster": "vehicles",
+   "kind": "activity",
+   "at": "2026-12-11T19:12:28Z",
+   "label": "Dec 11, 12:12 PM MST",
+   "text": "Car Bot handled 9 messages that day"
+  },
+  {
+   "bot": "live-bot-map",
+   "cluster": "map",
+   "kind": "activity",
+   "at": "2026-12-11T13:08:20Z",
+   "label": "Dec 11, 6:08 AM MST",
+   "text": "Live Bot Map handled 1 message that day"
+  },
   {
    "bot": "cfo-bot",
    "cluster": "money",
@@ -502,7 +566,7 @@
    "kind": "activity",
    "at": "2026-12-06T06:12:48Z",
    "label": "Dec 5, 11:12 PM MST",
-   "text": "Luna handled 53 messages that day"
+   "text": "Luna handled 51 messages that day"
   },
   {
    "bot": "pew-bot",
@@ -511,78 +575,6 @@
    "at": "2026-12-05T17:45:27Z",
    "label": "Dec 5, 10:45 AM MST",
    "text": "Pew Bot handled 3 messages that day"
-  },
-  {
-   "bot": "ghost-privacy-scrubber",
-   "cluster": "home",
-   "kind": "activity",
-   "at": "2026-12-05T05:11:56Z",
-   "label": "Dec 4, 10:11 PM MST",
-   "text": "Ghost · Privacy Scrubber handled 23 messages that day"
-  },
-  {
-   "bot": "live-bot-map",
-   "cluster": "map",
-   "kind": "activity",
-   "at": "2026-12-05T05:07:18Z",
-   "label": "Dec 4, 10:07 PM MST",
-   "text": "Live Bot Map handled 10 messages that day"
-  },
-  {
-   "bot": "stock-bot",
-   "cluster": "money",
-   "kind": "activity",
-   "at": "2026-12-05T03:38:31Z",
-   "label": "Dec 4, 8:38 PM MST",
-   "text": "Stock Bot handled 30 messages that day"
-  },
-  {
-   "bot": "luna",
-   "cluster": "home",
-   "kind": "activity",
-   "at": "2026-12-05T02:42:46Z",
-   "label": "Dec 4, 7:42 PM MST",
-   "text": "Luna handled 112 messages that day"
-  },
-  {
-   "bot": "roadtrip-bot",
-   "cluster": "vehicles",
-   "kind": "activity",
-   "at": "2026-12-05T02:20:42Z",
-   "label": "Dec 4, 7:20 PM MST",
-   "text": "Roadtrip Bot handled 18 messages that day"
-  },
-  {
-   "bot": "health-bot",
-   "cluster": "home",
-   "kind": "activity",
-   "at": "2026-12-05T02:18:16Z",
-   "label": "Dec 4, 7:18 PM MST",
-   "text": "Health Bot handled 18 messages that day"
-  },
-  {
-   "bot": "gc-motors",
-   "cluster": "work",
-   "kind": "activity",
-   "at": "2026-12-05T02:02:35Z",
-   "label": "Dec 4, 7:02 PM MST",
-   "text": "GC Motors handled 18 messages that day"
-  },
-  {
-   "bot": "cfo-bot",
-   "cluster": "money",
-   "kind": "activity",
-   "at": "2026-12-05T01:56:50Z",
-   "label": "Dec 4, 6:56 PM MST",
-   "text": "CFO Bot handled 1 message that day"
-  },
-  {
-   "bot": "pew-bot",
-   "cluster": "gear",
-   "kind": "activity",
-   "at": "2026-12-04T19:59:52Z",
-   "label": "Dec 4, 12:59 PM MST",
-   "text": "Pew Bot handled 21 messages that day"
   }
  ],
  "projects": []
